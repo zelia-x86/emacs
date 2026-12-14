@@ -69,6 +69,9 @@
 (global-display-line-numbers-mode t)
 ;; visible whitespace
 (global-whitespace-mode t)
+(setq whitespace-style
+      (remq 'lines whitespace-style))
+(add-to-list 'whitespace-style 'lines-char)
 
 ;; margin
 (global-display-fill-column-indicator-mode 1)
